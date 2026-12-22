@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:blake-noncentral-quaternion-twist:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9bbd6426a0210e263df72e68e164ac34077ccd3e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9bbd6426a0210e263df72e68e164ac34077ccd3e/D5/S3/Combinatorics/QuaternionSequences/BlakeConjecture52.lean"
+      },
+      "lineage": "collected:blake-noncentral-quaternion-twist:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "blake-noncentral-quaternion-twist",
+      "scope": "in_scope",
+      "statement": "Let $M\\ge1$, let $T$ be a finite abelian group of order $N$, and fix\n$u\\in Q_8\\setminus\\{\\pm1\\}$ and $(t,y)\\in\\mathbb Z\\times T$ with\n$(t\\bmod M,y)\\ne(0,0)$. For $A:\\{0,\\ldots,M-1\\}\\times T\\to Q_8$,\nput $B_A^u(t,y)=\\sum_{r=0}^{M-1}\\sum_{x\\in T} A(r,x)u^{-q_r}A(r',x+y)^*$\nwhere $r+t=q_rM+r'$, $0\\le r'<M$, and $*$ denotes conjugation. Then\n\\[\n \\min_A |B_A^u(t,y)|^2 =\n \\begin{cases}\n 1 & MN\\text{ odd},\\\\\n 2 & MN\\text{ even and }Nt\\text{ odd},\\\\\n 0 & MN\\text{ even and }Nt\\text{ even},\n \\end{cases}\n \\qquad |z|^2=zz^* .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "blake-noncentral-quaternion-twist"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:blake-noncentral-quaternion-twist:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9bbd6426a0210e263df72e68e164ac34077ccd3e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9bbd6426a0210e263df72e68e164ac34077ccd3e/D5/S3/Combinatorics/QuaternionSequences/BlakeConjecture52.lean"
+      },
+      "lineage": "collected:blake-noncentral-quaternion-twist:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "blake-noncentral-quaternion-twist",
+      "scope": "in_scope",
+      "statement": "For a word $s$ of length $M\\ge2$ over $Q_8$ and a twist\n$u\\in Q_8\\setminus\\{\\pm1\\}$, every odd integer shift has nonzero\ntwisted correlation, for both right and left extensions. In particular\nno such word has type $u$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "blake-noncentral-quaternion-twist"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:blake-noncentral-quaternion-twist:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9bbd6426a0210e263df72e68e164ac34077ccd3e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9bbd6426a0210e263df72e68e164ac34077ccd3e/D5/S3/Combinatorics/QuaternionSequences/BlakeConjecture52.lean"
+      },
+      "lineage": "collected:blake-noncentral-quaternion-twist:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "blake-noncentral-quaternion-twist",
+      "scope": "in_scope",
+      "statement": "Let $0<t<M$ be odd. For $s\\in\\{\\pm1,\\pm i\\}^M$ put\n$C(d)=\\sum_{r=0}^{M-1-d}s_rs_{r+d}^*$ for $0<d<M$.\nThen $C(t)\\ne iC(M-t)^*$. In any length-$M$ $i$-pair over $Q_8$\nthe two oppositely twisted correlations at $t$ cancel with both terms nonzero.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "blake-noncentral-quaternion-twist"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:blake-noncentral-quaternion-twist:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9bbd6426a0210e263df72e68e164ac34077ccd3e",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9bbd6426a0210e263df72e68e164ac34077ccd3e/D5/S3/Combinatorics/QuaternionSequences/BlakeConjecture52.lean"
+      },
+      "lineage": "collected:blake-noncentral-quaternion-twist:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "blake-noncentral-quaternion-twist",
+      "scope": "in_scope",
+      "statement": "For $M\\ge1$ and a finite abelian group $T$ of odd order with $M|T|>1$,\nno $Q_8$-array on $\\{0,\\ldots,M-1\\}\\times T$ has noncentral type\nin the first direction.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture",
+      "toolchain": null,
+      "version": 1,
+      "work": "blake-noncentral-quaternion-twist"
+    }
+  ]
+}

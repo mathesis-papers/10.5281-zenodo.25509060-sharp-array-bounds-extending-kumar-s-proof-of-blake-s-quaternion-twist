@@ -1,0 +1,215 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Quaternion sequences; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp array bounds extending Kumar's proof\\of Blake's quaternion twist conjecture}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Kumar's shift-one proof (Theorem~1, released 29 November 2026)
+of Blake's nonexistence conjecture for noncentral twists
+(arXiv:2611.19627v1, Conjecture~5.2, p.~8) to sharp bounds at each
+nonidentity shift of a quaternion array. The minimum squared norm of
+the twisted correlation is one for odd volume. For even volume it is
+two if both the shift in the twisted direction and the transverse size
+are odd, and zero otherwise. We attain each minimum by prescribing the
+summands along cycles of the translation.
+\end{abstract}
+
+\section{Which shifts force a nonzero correlation?}
+
+Write $Q_8=\{\pm1,\pm i,\pm j,\pm k\}$ with $i^2=j^2=k^2=ijk=-1$.
+Blake \cite[Conjecture~5.2, p.~8]{sequences} states
+\begin{quote}
+``No sequence of length $M\ge2$ over $Q_8$ has type $\pm i$, $\pm j$ or $\pm k$.''
+\end{quote}
+Type requires vanishing at every shift outside the multiples of $M$.
+Kumar \cite[Theorem~1, p.~1 and \S2, p.~2]{kumar} proves nonvanishing
+at shift one by reducing the summands modulo the centre.
+We determine the least possible magnitude at any one shift, even when
+the entries also vary in periodic transverse directions.
+
+Let $M\ge1$ and let $T$ be a finite abelian group of order $N$.
+An array $A$ on $X=\{0,\ldots,M-1\}\times T$ takes values in $Q_8$.
+For a noncentral twist $u\in Q_8\setminus\{\pm1\}$, use Blake's conventions
+\cite[Definition~2.1, p.~4]{sequences}, \cite[Definition~2.1, p.~3]{arrays}
+\[
+ E(qM+r,x)=A(r,x)u^q,\qquad
+ B_A^u(t,y)=\sum_{(r,x)\in X}A(r,x)E(r+t,x+y)^* .
+\]
+Here $q,t\in\mathbb Z$, $(r,x)\in X$, $y\in T$, and $*$ denotes
+quaternion conjugation. Type $u$ means $B_A^u(t,y)=0$ whenever
+$(t\bmod M,y)\ne(0,0)$. Indeed the full correlation over $4M$ rows
+is $4B_A^u$ by \cite[(2.1), p.~3]{arrays}, since translating by $M$
+multiplies both entries on the right by $u$.
+
+\begin{theorem}\label{main}
+Let $M\ge1$, let $T$ be a finite abelian group of order $N$, and fix
+$u\in Q_8\setminus\{\pm1\}$ and $(t,y)\in\mathbb Z\times T$ with
+$(t\bmod M,y)\ne(0,0)$. For $A:\{0,\ldots,M-1\}\times T\to Q_8$,
+put $B_A^u(t,y)=\sum_{r=0}^{M-1}\sum_{x\in T} A(r,x)u^{-q_r}A(r',x+y)^*$
+where $r+t=q_rM+r'$, $0\le r'<M$, and $*$ denotes conjugation. Then
+\[
+ \min_A |B_A^u(t,y)|^2 =
+ \begin{cases}
+ 1 & MN\text{ odd},\\
+ 2 & MN\text{ even and }Nt\text{ odd},\\
+ 0 & MN\text{ even and }Nt\text{ even},
+ \end{cases}
+ \qquad |z|^2=zz^* .
+\]
+\end{theorem}
+
+\newpage
+\section{Prescribing the summands}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For $a=(r,x)$ write $r+t=q_rM+r'$ with $0\le r'<M$.
+Then $\sigma(a)=(r',x+y)$ permutes $X$. The summand at $a$ is
+\[
+ c_a=A(a)u^{-q_r}A(\sigma(a))^* .
+\]
+Write $[v]$ for the class of $v\in Q_8$ modulo $\{\pm1\}$. Basis units
+commute up to sign, so these classes commute. Summing the division
+identities over $r$ gives $\sum_r q_r=t$, also for negative $t$.
+Thus Kumar's parity calculation \cite[\S2]{kumar} becomes
+\begin{equation}\label{parity}
+ \prod_{a\in X}[c_a]=[u]^{-Nt}
+ \prod_{a\in X}[A(a)]\prod_{a\in X}[A(\sigma(a))]^{-1}=[u]^{-Nt}.
+\end{equation}
+A zero sum requires equal counts of opposite units on each axis,
+hence an even number of terms and trivial class product. Since $[u]$
+has order two, this requires even $Nt$. Moreover, the squared norm
+is congruent to $MN$ modulo two, since each signed unit contributes
+one odd coordinate and squaring preserves parity. These are the
+claimed lower bounds.
+
+\paragraph{One cycle.}
+Let $L$ be the order of $(t\bmod M,y)$ in
+$(\mathbb Z/M\mathbb Z)\times T$. Translation has $g=MN/L$ cycles
+of length $L\ge2$. On each cycle summing the division identities gives
+$\sum q_r=h=Lt/M$, counting one term per position. Hence $gh=Nt$.
+Set $p=u^{-h}$. Any ordered list of $L$ units with product $p$ can
+serve as the summands on a cycle. Set the first entry to $1$ and continue by
+\[
+ A(\sigma(a))=c_a^* A(a) u^{-q_r}.
+\]
+Substitution recovers $c_a$. After one circuit the entry is
+$(\prod c_a)^*u^{-h}=p^*p=1$, since conjugation reverses the ordered
+product. The cycles use disjoint entries.
+
+\paragraph{Two cycles with cancelling sums.}
+For even $L$ use $(p,1,\ldots,1)$ and its termwise negative. For odd
+$L\ge3$ use
+\[
+ (i,j,-kp,1,\ldots,1)
+\]
+and its termwise negative with the first two terms interchanged.
+The first product is $p$ since $ij=k$. Negating changes its sign,
+and the interchange restores it since $ji=-ij$. In both cases the
+two sums cancel. For even $g$ this finishes the construction, as both
+$MN=gL$ and $Nt=gh$ are even.
+
+\paragraph{An unpaired cycle.}
+Suppose $g$ is odd. If $L=2b+1$, take $b$ copies of $(1,-1)$
+followed by $(-1)^bp$. The product is $p$ and the sum has norm one.
+If $L=2b+2$, start with $b$ copies of $(1,-1)$ and put $v=(-1)^bp$.
+The last two terms must have product $v$. For odd $h$ take $(1,v)$,
+whose sum has squared norm two because $v$ is purely imaginary.
+For even $h$ take $(1,-1)$ if $v=-1$ and $(i,-i)$ if $v=1$.
+Both sums vanish. Since $h$ has the parity of $Nt$, each list
+attains the required bound.
+\end{proof}
+
+\newpage
+\section{Consequences for Blake's conjecture}
+
+\begin{corollary}
+For a word $s$ of length $M\ge2$ over $Q_8$ and a twist
+$u\in Q_8\setminus\{\pm1\}$, every odd integer shift has nonzero
+twisted correlation, for both right and left extensions. In particular
+no such word has type $u$.
+\end{corollary}
+\begin{proof}
+For the right extension take $N=1$. At odd shifts the class product
+in \eqref{parity} is nontrivial, even at multiples of $M$.
+Replacing $s_ru^q$ by $u^qs_r$ preserves each class and hence this
+obstruction. Shift one suffices for the conjecture.
+\end{proof}
+
+\begin{corollary}
+Let $0<t<M$ be odd. For $s\in\{\pm1,\pm i\}^M$ put
+$C(d)=\sum_{r=0}^{M-1-d}s_rs_{r+d}^*$ for $0<d<M$.
+Then $C(t)\ne iC(M-t)^*$. In any length-$M$ $i$-pair over $Q_8$
+the two oppositely twisted correlations at $t$ cancel with both terms nonzero.
+\end{corollary}
+\begin{proof}
+Splitting at the wrap and commuting complex factors gives
+$C(t)-iC(M-t)^*$ for the right $i$-twisted correlation
+\cite[(5.1), p.~8]{sequences}. Apply Corollary~2 here and to each
+member of the pair, whose extended correlations sum to zero by
+\cite[Definition~4.1, p.~6]{sequences}. Each extended correlation
+is four times its base sum \cite[Lemma~2.2, p.~4]{sequences}.
+\end{proof}
+
+\begin{corollary}
+For $M\ge1$ and a finite abelian group $T$ of odd order with $M|T|>1$,
+no $Q_8$-array on $\{0,\ldots,M-1\}\times T$ has noncentral type
+in the first direction.
+\end{corollary}
+\begin{proof}
+For $M\ge2$ take $(1,0)$ in Theorem~1. For $M=1$ take $(0,y)$
+with $y\ne0$.
+\end{proof}
+This addresses the odd transverse sizes in Blake's shape question
+\cite[\S9, p.~11]{arrays}. For even $N$ each shift separately admits
+zero. Simultaneous vanishing is a further condition, achieved for
+example by Blake's $2\times2$ array \cite[\S7, p.~10]{arrays}.
+
+\paragraph{Formal scope.}
+In Lean, \href{https://github.com/the-omega-institute/trureturing/blob/9bbd6426a0210e263df72e68e164ac34077ccd3e/D5/S3/Combinatorics/QuaternionSequences/BlakeConjecture52.lean}{\texttt{blake\_conjecture\_5\_2}}
+gives some nonzero correlation at $0<t<M$ for each word and
+noncentral twist when $M\ge2$.
+For arrays with odd transverse size $N$ and $M\ge2$, the declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/73c85e5ed119405484a5007171dfaba541dd902a/D5/S3/Combinatorics/QuaternionSequences/BlakeConjecture52.lean}{\texttt{odd\_transverse\_nonvanishing}}
+gives a nonidentity shift with nonzero base and full correlations.
+The sharp minima, specified shifts, left extension, pair consequences
+and $M=1$ case have written proofs above.
+
+\begin{thebibliography}{9}
+\bibitem{sequences} S. Blake, \emph{A Recursive Construction of Perfect and Odd Perfect
+Sequences of Unbounded Length over the Unit Quaternions} (2026).
+\href{https://arxiv.org/abs/2611.19627v1}{arXiv:2611.19627v1}.
+\bibitem{arrays} S. Blake, \emph{A Recursive Construction of Perfect Arrays of Every
+Shape $2^{a_1}\times\cdots\times2^{a_d}$ over the Unit Quaternions} (2026).
+\href{https://arxiv.org/abs/2611.20804v1}{arXiv:2611.20804v1}.
+\bibitem{kumar} H. Kumar, \emph{Proof of Sam Blake's Conjecture 5.2 via a Uniform
+Lag-One Parity Obstruction over $Q_8$}, dated 27 November 2026.
+\href{https://github.com/Heman10x-NGU/solved-conjectures-H/blob/359f52bd3dd57079a58b304327bd84b1e4aa8812/problems/09-blake-quaternion-5-2/paper.pdf}{Released 29 November 2026}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+
