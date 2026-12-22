@@ -5,13 +5,15 @@
 We extend Kumar's shift-one proof (Theorem 1, released 29 November 2026) of Blake's nonexistence conjecture for noncentral twists (arXiv:2611.19627v1, Conjecture 5.2, p. 8) to sharp bounds at each nonidentity shift of a quaternion array. The minimum squared norm of the twisted correlation is one for odd volume. For even volume it is two if both the shift in the twisted direction and the transverse size are odd, and zero otherwise. We attain each minimum by prescribing the summands along cycles of the translation.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25509061](https://doi.org/10.5281/zenodo.25509061)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25509060](https://doi.org/10.5281/zenodo.25509060)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [blake-noncentral-quaternion-twist](https://mathesis-omega-research.apps.chrono-ai.fun/papers/blake-noncentral-quaternion-twist?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/blake-noncentral-quaternion-twist?version=1
+Haobo Ma, Wenlin Zhang (2026). Sharp array bounds extending Kumar's proof of Blake's quaternion twist conjecture. Mathesis, version 1. https://doi.org/10.5281/zenodo.25509061
 
 ## Statement progress
 
