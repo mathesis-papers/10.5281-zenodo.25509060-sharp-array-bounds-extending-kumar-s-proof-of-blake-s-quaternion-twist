@@ -1,6 +1,9 @@
 {
   "doi": null,
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/",
